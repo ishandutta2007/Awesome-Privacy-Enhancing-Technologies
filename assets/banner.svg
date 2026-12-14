@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <!-- Gradient for background -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#161b22;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0d1117;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradient for title text -->
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#a371f7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradient for subtitle text -->
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b949e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Animated particles -->
+    <radialGradient id="particleGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0" />
+    </radialGradient>
+    
+    <!-- Animated lines gradient -->
+    <linearGradient id="lineGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0" />
+      <stop offset="50%" style="stop-color:#58a6ff;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0" />
+    </linearGradient>
+    
+    <!-- Shield gradient -->
+    <linearGradient id="shieldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#a371f7;stop-opacity:0.1" />
+    </linearGradient>
+    
+    <!-- Pulse animation -->
+    <animateTransform id="pulseAnim" attributeName="transform" type="scale" values="1;1.05;1" dur="3s" repeatCount="indefinite" />
+    
+    <!-- Float animation -->
+    <animateTransform id="floatAnim" attributeName="transform" type="translate" values="0,0;0,-5;0,0" dur="4s" repeatCount="indefinite" />
+    
+    <!-- Rotate animation -->
+    <animateTransform id="rotateAnim" attributeName="transform" type="rotate" values="0 600 150;360 600 150" dur="20s" repeatCount="indefinite" />
+    
+    <!-- Particle positions and animations -->
+    <g id="particles">
+      <circle cx="100" cy="80" r="3" fill="url(#particleGlow)">
+        <animate attributeName="opacity" values="0.2;0.8;0.2" dur="3s" repeatCount="indefinite" begin="0s" />
+        <animate attributeName="cy" values="80;70;80" dur="4s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="200" cy="220" r="2" fill="url(#particleGlow)">
+        <animate attributeName="opacity" values="0.3;0.9;0.3" dur="2.5s" repeatCount="indefinite" begin="0.5s" />
+        <animate attributeName="cy" values="220;210;220" dur="3.5s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="350" cy="60" r="4" fill="url(#particleGlow)">
+        <animate attributeName="opacity" values="0.1;0.7;0.1" dur="3.5s" repeatCount="indefinite" begin="1s" />
+        <animate attributeName="cy" values="60;50;60" dur="4.5s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="500" cy="250" r="2" fill="url(#particleGlow)">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="2s" repeatCount="indefinite" begin="1.5s" />
+        <animate attributeName="cy" values="250;240;250" dur="3s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="650" cy="40" r="3" fill="url(#particleGlow)">
+        <animate attributeName="opacity" values="0.2;0.8;0.2" dur="3s" repeatCount="indefinite" begin="2s" />
+        <animate attributeName="cy" values="40;30;40" dur="4s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="800" cy="200" r="2" fill="url(#particleGlow)">
+        <animate attributeName="opacity" values="0.3;0.9;0.3" dur="2.5s" repeatCount="indefinite" begin="2.5s" />
+        <animate attributeName="cy" values="200;190;200" dur="3.5s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="950" cy="100" r="3" fill="url(#particleGlow)">
+        <animate attributeName="opacity" values="0.1;0.7;0.1" dur="3.5s" repeatCount="indefinite" begin="3s" />
+        <animate attributeName="cy" values="100;90;100" dur="4.5s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="1100" cy="260" r="2" fill="url(#particleGlow)">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="2s" repeatCount="indefinite" begin="3.5s" />
+        <animate attributeName="cy" values="260;250;260" dur="3s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    
+    <!-- Animated flowing lines -->
+    <g id="flowLines">
+      <path d="M0,150 Q300,100 600,150 T1200,150" fill="none" stroke="url(#lineGradient)" stroke-width="1" opacity="0.4">
+        <animate attributeName="stroke-dashoffset" values="0;-100" dur="3s" repeatCount="indefinite" />
+        <animate attributeName="d" values="M0,150 Q300,100 600,150 T1200,150; M0,150 Q300,200 600,150 T1200,150; M0,150 Q300,100 600,150 T1200,150" dur="6s" repeatCount="indefinite" />
+      </path>
+      <path d="M0,100 Q300,150 600,100 T1200,100" fill="none" stroke="url(#lineGradient)" stroke-width="1" opacity="0.3">
+        <animate attributeName="stroke-dashoffset" values="0;-100" dur="4s" repeatCount="indefinite" />
+        <animate attributeName="d" values="M0,100 Q300,150 600,100 T1200,100; M0,100 Q300,50 600,100 T1200,100; M0,100 Q300,150 600,100 T1200,100" dur="8s" repeatCount="indefinite" />
+      </path>
+      <path d="M0,200 Q300,250 600,200 T1200,200" fill="none" stroke="url(#lineGradient)" stroke-width="1" opacity="0.3">
+        <animate attributeName="stroke-dashoffset" values="0;-100" dur="3.5s" repeatCount="indefinite" />
+        <animate attributeName="d" values="M0,200 Q300,250 600,200 T1200,200; M0,200 Q300,150 600,200 T1200,200; M0,200 Q300,250 600,200 T1200,200" dur="7s" repeatCount="indefinite" />
+      </path>
+    </g>
+    
+    <!-- Shield shape -->
+    <path id="shieldPath" d="M600,50 L700,50 L700,100 Q700,140 600,180 Q500,140 500,100 L500,50 Z" fill="url(#shieldGradient)" stroke="#58a6ff" stroke-width="2" opacity="0.6">
+      <animateTransform attributeName="transform" type="scale" values="1;1.02;1" dur="4s" repeatCount="indefinite" />
+    </path>
+    
+    <!-- Lock icon path -->
+    <path id="lockPath" d="M565,90 L565,75 Q565,65 575,65 L625,65 Q635,65 635,75 L635,90 L635,115 Q635,125 625,125 L575,125 Q565,125 565,115 Z M585,75 L585,70 Q585,65 590,65 L610,65 Q615,65 615,70 L615,75 M575,95 L575,115 M590,95 L590,115 M605,95 L605,115 M620,95 L620,115" fill="none" stroke="#58a6ff" stroke-width="2" stroke-linecap="round" opacity="0.8">
+      <animateTransform attributeName="transform" type="translate" values="0,0;0,-3;0,0" dur="3s" repeatCount="indefinite" />
+    </path>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)" />
+  
+  <!-- Animated flowing lines (background) -->
+  <use href="#flowLines" />
+  
+  <!-- Animated particles (background) -->
+  <use href="#particles" />
+  
+  <!-- Shield with lock (center-left, animated) -->
+  <g transform="translate(150, 75)">
+    <use href="#shieldPath" />
+    <use href="#lockPath" />
+  </g>
+  
+  <!-- Title (foreground, always visible) -->
+  <text x="400" y="130" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="48" font-weight="800" fill="url(#titleGradient)" text-anchor="middle" dominant-baseline="middle" letter-spacing="1">
+    Awesome Privacy-Enhancing Technologies
+  </text>
+  
+  <!-- Subtitle (foreground, always visible) -->
+  <text x="400" y="190" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" fill="url(#subtitleGradient)" text-anchor="middle" dominant-baseline="middle" letter-spacing="0.5">
+    Homomorphic Encryption • Differential Privacy • Secure MPC • Synthetic Data • Federated Learning
+  </text>
+  
+  <!-- Decorative accent bars (foreground) -->
+  <rect x="350" y="230" width="100" height="3" rx="1.5" fill="#58a6ff" opacity="0.8">
+    <animate attributeName="width" values="100;150;100" dur="3s" repeatCount="indefinite" />
+    <animate attributeName="x" values="350;325;350" dur="3s" repeatCount="indefinite" />
+  </rect>
+  <rect x="350" y="238" width="60" height="2" rx="1" fill="#a371f7" opacity="0.6">
+    <animate attributeName="width" values="60;100;60" dur="2.5s" repeatCount="indefinite" />
+    <animate attributeName="x" values="350;330;350" dur="2.5s" repeatCount="indefinite" />
+  </rect>
+  
+  <!-- Version/date badge (foreground) -->
+  <g transform="translate(1000, 20)">
+    <rect width="160" height="36" rx="18" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.9" />
+    <text x="80" y="24" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#8b949e" text-anchor="middle" dominant-baseline="middle">Updated March 2026</text>
+  </g>
+  
+  <!-- Tech tags (foreground) -->
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#58a6ff" opacity="0.8">
+    <g transform="translate(850, 160)">
+      <rect x="0" y="0" width="70" height="22" rx="11" fill="#1f6feb" opacity="0.3" stroke="#1f6feb" stroke-width="1" />
+      <text x="35" y="15" text-anchor="middle" dominant-baseline="middle">FHE</text>
+    </g>
+    <g transform="translate(850, 190)">
+      <rect x="0" y="0" width="90" height="22" rx="11" fill="#a371f7" opacity="0.3" stroke="#a371f7" stroke-width="1" />
+      <text x="45" y="15" text-anchor="middle" dominant-baseline="middle">DP</text>
+    </g>
+    <g transform="translate(950, 160)">
+      <rect x="0" y="0" width="90" height="22" rx="11" fill="#f78166" opacity="0.3" stroke="#f78166" stroke-width="1" />
+      <text x="45" y="15" text-anchor="middle" dominant-baseline="middle">MPC</text>
+    </g>
+    <g transform="translate(950, 190)">
+      <rect x="0" y="0" width="100" height="22" rx="11" fill="#3fb950" opacity="0.3" stroke="#3fb950" stroke-width="1" />
+      <text x="50" y="15" text-anchor="middle" dominant-baseline="middle">Synthetic</text>
+    </g>
+    <g transform="translate(1060, 160)">
+      <rect x="0" y="0" width="70" height="22" rx="11" fill="#d2a8ff" opacity="0.3" stroke="#d2a8ff" stroke-width="1" />
+      <text x="35" y="15" text-anchor="middle" dominant-baseline="middle">FL</text>
+    </g>
+  </g>
+</svg>
