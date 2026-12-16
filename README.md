@@ -63,11 +63,11 @@ The **Privacy-Enhancing Technologies (PETs)** market is estimated at **$2.8B in 
 
 ## 🌟 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Each entry includes a live star badge linking to the stargazers page.*
+*Sorted by GitHub_Stars (descending). Each entry includes a live Stars_Badge linking to the stargazers page.*
 
 ### 🔐 Homomorphic Encryption (FHE)
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[Microsoft SEAL](https://github.com/microsoft/SEAL)** [![Stars](https://img.shields.io/github/stars/microsoft/SEAL?style=social)](https://github.com/microsoft/SEAL/stargazers) | 4,073 ⭐ | Reference open-source FHE library (MIT) implementing leveled BFV and CKKS with memory safety guarantees and Intel HEXL acceleration. The most widely deployed FHE library for production-adjacent workloads. |
 | **[Google Differential Privacy](https://github.com/google/differential-privacy)** [![Stars](https://img.shields.io/github/stars/google/differential-privacy?style=social)](https://github.com/google/differential-privacy/stargazers) | 3,386 ⭐ | Open-source collection (Apache 2.0) for producing statistics from sensitive datasets with calibrated noise. Includes building blocks in C++, Go, and Java (Laplace/Gaussian mechanisms, private count/sum/mean/variance/quantiles), end-to-end frameworks (Privacy on Beam for Go, PipelineDP4j for Java/Kotlin/Scala), privacy accounting, stochastic tester, and DP Auditorium. |
@@ -85,20 +85,20 @@ The **Privacy-Enhancing Technologies (PETs)** market is estimated at **$2.8B in 
 
 ### 🔒 Secure Multi-Party Computation (MPC)
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[PriX](https://pypi.org/project/prix-jax/)** | — | High-performance JAX/XLA drop-in alternative to CrypTen (NeurIPS 2021) for private machine learning and LLM research via MPC. Unifies four MPC approximation paradigms (CuRL CAMLIS 2024, SHAFT NDSS 2025, CrypTen NeurIPS 2021, Fission IEEE CNS 2025) with a single `mode=` argument. Claims **1.5x–6.3x faster on CPU, 2.0x–10.3x faster on GPU** across 60 benchmarks. Python 3.10–3.13, CPU/CUDA/TPU via `pip install prix-jax`. |
 
 ### 🎲 Synthetic Data
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[synthschema](https://pypi.org/project/synthschema/)** | — | Open-source, schema-driven synthetic data generator for tabular and relational datasets. Learns statistical shape (marginals + Gaussian copula) and generates rows without copying real records. **Multi-table with key integrity** (parents first, child counts conditioned on parent). **Schema-only mode** generates from SQL DDL with no seed data. Rules enforced on 100% of rows. Privacy by construction: IDs, names, emails generated, never learned. Quality, structure, rules, and privacy roll up into a single pass/fail certificate. |
 | **[gigi-dream](https://pypi.org/project/gigi-dream/)** | — | Synthetic data generation for test fixtures, dev environments, and privacy-aware demos (MIT). Statistically faithful records that aren't real records. Per-column distribution sampling with temperature control. **Explicitly not for ε-differential privacy**—use a DP-specific library for formal guarantees. Single tables only; correlations between columns not preserved in v0. |
 
 ### ⚡ Additional Strong Open-Source Options
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[Palisade (now OpenFHE)](https://github.com/openfheorg/openfhe-development)** [![Stars](https://img.shields.io/github/stars/openfheorg/openfhe-development?style=social)](https://github.com/openfheorg/openfhe-development/stargazers) | 1,244 ⭐ | Lattice-based cryptography library supporting Toros FHE and multi-party HE. Predecessor to OpenFHE. |
 | **[blyss](https://github.com/blyss-org/blyss)** | — | FHE library specialized for private information retrieval (Rust). PIR-focused FHE. |
